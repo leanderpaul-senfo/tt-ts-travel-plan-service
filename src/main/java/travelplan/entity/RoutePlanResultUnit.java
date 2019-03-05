@@ -1,9 +1,9 @@
-package travelplan.domain;
+package travelplan.entity;
 
 import java.util.ArrayList;
 import java.util.Date;
 
-public class TravelAdvanceResultUnit {
+public class RoutePlanResultUnit {
 
     private String tripId;
 
@@ -17,17 +17,13 @@ public class TravelAdvanceResultUnit {
 
     private String priceForSecondClassSeat;
 
-    private int numberOfRestTicketSecondClass;
-
     private String priceForFirstClassSeat;
-
-    private int numberOfRestTicketFirstClass;
 
     private Date startingTime;
 
     private Date endTime;
 
-    public TravelAdvanceResultUnit() {
+    public RoutePlanResultUnit() {
         //Default Constructor
     }
 
@@ -79,28 +75,12 @@ public class TravelAdvanceResultUnit {
         this.priceForSecondClassSeat = priceForSecondClassSeat;
     }
 
-    public int getNumberOfRestTicketSecondClass() {
-        return numberOfRestTicketSecondClass;
-    }
-
-    public void setNumberOfRestTicketSecondClass(int numberOfRestTicketSecondClass) {
-        this.numberOfRestTicketSecondClass = numberOfRestTicketSecondClass;
-    }
-
     public String getPriceForFirstClassSeat() {
         return priceForFirstClassSeat;
     }
 
     public void setPriceForFirstClassSeat(String priceForFirstClassSeat) {
         this.priceForFirstClassSeat = priceForFirstClassSeat;
-    }
-
-    public int getNumberOfRestTicketFirstClass() {
-        return numberOfRestTicketFirstClass;
-    }
-
-    public void setNumberOfRestTicketFirstClass(int numberOfRestTicketFirstClass) {
-        this.numberOfRestTicketFirstClass = numberOfRestTicketFirstClass;
     }
 
     public Date getStartingTime() {

@@ -1,4 +1,4 @@
-package travelplan.domain;
+package travelplan.entity;
 
 import javax.validation.Valid;
 import javax.validation.constraints.NotNull;

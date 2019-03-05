@@ -1,4 +1,4 @@
-package travelplan.domain;
+package travelplan.entity;
 
 import java.util.Date;
 
