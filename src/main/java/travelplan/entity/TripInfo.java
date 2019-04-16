@@ -2,7 +2,7 @@ package travelplan.entity;
 
 import java.util.Date;
 
-public class QueryInfo {
+public class TripInfo {
 
     private String startingPlace;
 
@@ -10,7 +10,7 @@ public class QueryInfo {
 
     private Date departureTime;
 
-    public QueryInfo() {
+    public TripInfo() {
         //Default Constructor
     }
 

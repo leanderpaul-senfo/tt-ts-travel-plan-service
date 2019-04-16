@@ -2,7 +2,7 @@ package travelplan.entity;
 
 import java.util.Date;
 
-public class GetRoutePlanInfo {
+public class RoutePlanInfo {
 
     private String formStationName;
 
@@ -12,11 +12,11 @@ public class GetRoutePlanInfo {
 
     private int num;
 
-    public GetRoutePlanInfo() {
+    public RoutePlanInfo() {
         //Empty Constructor
     }
 
-    public GetRoutePlanInfo(String formStationName, String toStationName, Date travelDate, int num) {
+    public RoutePlanInfo(String formStationName, String toStationName, Date travelDate, int num) {
         this.formStationName = formStationName;
         this.toStationName = toStationName;
         this.travelDate = travelDate;

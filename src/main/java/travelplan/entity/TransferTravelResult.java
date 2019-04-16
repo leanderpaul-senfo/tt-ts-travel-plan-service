@@ -2,41 +2,20 @@ package travelplan.entity;
 
 import java.util.ArrayList;
 
-public class TransferTravelSearchResult {
-
-    private boolean status;
-
-    private String message;
+public class TransferTravelResult {
 
     private ArrayList<TripResponse> firstSectionResult;
 
     private ArrayList<TripResponse> secondSectionResult;
 
-    public TransferTravelSearchResult() {
+    public TransferTravelResult() {
         //Default Constructor
     }
 
-    public TransferTravelSearchResult(boolean status, String message, ArrayList<TripResponse> firstSectionResult, ArrayList<TripResponse> secondSectionResult) {
-        this.status = status;
-        this.message = message;
+    public TransferTravelResult(ArrayList<TripResponse> firstSectionResult, ArrayList<TripResponse> secondSectionResult) {
+
         this.firstSectionResult = firstSectionResult;
         this.secondSectionResult = secondSectionResult;
-    }
-
-    public boolean isStatus() {
-        return status;
-    }
-
-    public void setStatus(boolean status) {
-        this.status = status;
-    }
-
-    public String getMessage() {
-        return message;
-    }
-
-    public void setMessage(String message) {
-        this.message = message;
     }
 
     public ArrayList<TripResponse> getFirstSectionResult() {

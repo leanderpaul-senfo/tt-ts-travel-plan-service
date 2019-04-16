@@ -2,7 +2,7 @@ package travelplan.entity;
 
 import java.util.Date;
 
-public class TransferTravelSearchInfo {
+public class TransferTravelInfo {
 
     private String fromStationName;
 
@@ -14,11 +14,11 @@ public class TransferTravelSearchInfo {
 
     private String trainType;
 
-    public TransferTravelSearchInfo() {
+    public TransferTravelInfo() {
         //Empty Constructor
     }
 
-    public TransferTravelSearchInfo(String fromStationName, String viaStationName, String toStationName, Date travelDate, String trainType) {
+    public TransferTravelInfo(String fromStationName, String viaStationName, String toStationName, Date travelDate, String trainType) {
         this.fromStationName = fromStationName;
         this.viaStationName = viaStationName;
         this.toStationName = toStationName;
